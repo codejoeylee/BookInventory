@@ -6,7 +6,7 @@ I wrote this software to demonstrate the C++ language fundamentals required for 
 
 My purpose for writing this software was to gain hands-on experience with C++ syntax and features not present in JavaScript, specifically manual memory management and polymorphic behavior through virtual functions. This builds a foundation for future embedded systems or performance-critical application development.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/CmG6mEQ3ZNw?si=KnSQCv--5LLmS21I)
 
 # Development Environment
 
